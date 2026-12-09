@@ -129,17 +129,10 @@ The backend is configured as Vercel serverless functions with:
    - Frontend: http://localhost:5173
    - Backend API: http://localhost:5000
 
-## 🌐 Previously documented deployment URLs
-
-Availability and backend connectivity are not verified.
-
-- **Frontend**: [https://budget-app-frontend-jet.vercel.app](https://budget-app-frontend-jet.vercel.app)
-- **Backend API**: [https://budget-tracker-app.vercel.app](https://budget-tracker-app.vercel.app)
-
 ## 📊 Features Overview
 
 ### User Management
-- Secure registration and login
+- Registration and login
 - Profile management with image upload
 - Budget limit configuration
 - Password reset functionality
@@ -194,7 +187,3 @@ The backend package declares ISC in its package manifest; no repository-wide lic
 
 **Hassaan Raheel**
 - GitHub: [@hassaan200416](https://github.com/hassaan200416)
-
----
-
-**Status**: Application source and deployment configuration; production readiness has not been independently verified.
